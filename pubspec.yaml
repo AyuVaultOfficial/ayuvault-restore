@@ -1,0 +1,22 @@
+name: ayuvault_restore
+description: Offline AyuVault .avault backup verifier and extractor.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+executables:
+  ayuvault-restore: ayuvault_restore
+
+dependencies:
+  archive: 4.0.9
+  args: ^2.7.0
+  crypto: ^3.0.7
+  cryptography: ^2.9.0
+  path: ^1.9.1
+  pointycastle: ^4.0.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
